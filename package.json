@@ -1,0 +1,14 @@
+{
+  "name": "simple-node-app",
+  "version": "1.0.0",
+  "description": "A simple zero-dependency Node.js HTTP application",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
