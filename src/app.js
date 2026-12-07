@@ -18,7 +18,7 @@ export function handleRequest(req, res) {
 
   if (req.method === 'GET' && url.pathname === '/health') {
     return sendJson(res, 200, {
-      status: 'ok v1.0.2',
+      status: 'ok v1.0.23',
       uptime: process.uptime(),
       timestamp: new Date().toISOString()
     });
