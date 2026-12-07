@@ -37,3 +37,5 @@ export function handleRequest(req, res) {
 export function createApp() {
   return http.createServer(handleRequest);
 }
+
+export default handleRequest;
